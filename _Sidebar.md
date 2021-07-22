@@ -10,4 +10,4 @@ Modelling
 
 ***
 
-[Emission Shaders](https://github.com/LarsZauberer/Hekate/wiki/Emission_Shaders)
+[Emission Shaders](https://github.com/LarsZauberer/Hekate/wiki/Emission-Shaders)
