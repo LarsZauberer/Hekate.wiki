@@ -3,8 +3,6 @@ General:
 
 [Home](https://github.com/LarsZauberer/Hekate/wiki)
 
----
-
 Modelling
 ---
 
