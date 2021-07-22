@@ -4,4 +4,4 @@ When you are in the object modelling phase create light sources on all the surfa
 
 Afterwards you can go normally into your map creation process.
 
-Important: If this emission object moves in some way make sure it is a `DynamicObject` and it has the custom property emission in blender.
+Important: If this emission object moves in some way make sure it is a `DynamicObject` and it has the custom property emission in blender. Also in this context make sure all your lights in the model have `Light` in their name.
