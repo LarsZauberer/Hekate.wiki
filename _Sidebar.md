@@ -3,6 +3,11 @@ General:
 
 [Home](https://github.com/LarsZauberer/Hekate/wiki)
 
+Getting Started:
+---
+
+[Start](https://github.com/LarsZauberer/Hekate/wiki/Start)
+
 Blender Modelling
 ---
 
