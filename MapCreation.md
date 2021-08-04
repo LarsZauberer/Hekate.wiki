@@ -4,6 +4,8 @@ If you just finished creating a model, open a new blender project. Then open the
 Hekate blender addon by pressing the right little arrow in the corner of the
 viewport and press the Hekate Tab.
 
+![The Hekate Addon](https://github.com/LarsZauberer/Hekate/wiki/Examples/HekateAddon.png "Hekate Addon")
+
 ## 1. Import Objects
 The first step is to import some models you created earlier. Select a `.blend`
 file you want to import and press import. Here you can freely transform your
