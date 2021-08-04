@@ -8,6 +8,8 @@ Getting Started:
 
 [Start](https://github.com/LarsZauberer/Hekate/wiki/Start)
 
+[Loading Maps](https://github.com/LarsZauberer/Hekate/wiki/MapLoader)
+
 Blender Modelling
 ---
 
