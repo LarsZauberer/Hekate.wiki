@@ -21,6 +21,11 @@ Blender Modelling
 
 [Emission Shaders](https://github.com/LarsZauberer/Hekate/wiki/Emission-Shaders)
 
+Advanced
+---
+
+[Multipart GameObject](https://github.com/LarsZauberer/Hekate/wiki/Multipart-GameObject)
+
 Publishing
 ---
 [Packaging](https://github.com/LarsZauberer/Hekate/wiki/Export)
